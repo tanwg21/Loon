@@ -9,7 +9,7 @@ DOMAIN-SUFFIX, okx-dns2.com, OKX
 DOMAIN-SUFFIX, okx-dns3.com, OKX
 DOMAIN-SUFFIX, okx-dns4.com, OKX
 DOMAIN-SUFFIX, okex.org, OKX
-DOMAIN-SUFFIX, okx.com.cdn.cloudflare.net, OKX
+DOMAIN-SUFFIX, static.okx.com OKX
 
 # OKX CDN & API 常用服务
 DOMAIN-SUFFIX, okx-s3.com, OKX
